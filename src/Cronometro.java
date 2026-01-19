@@ -21,7 +21,9 @@ public class Cronometro {
     }
 
     public void tic() {
-        // TODO: solo sumar si está en marcha
+        if (enMarcha){
+            segundos++;
+        }
     }
 
     public String mostrarTiempo() {

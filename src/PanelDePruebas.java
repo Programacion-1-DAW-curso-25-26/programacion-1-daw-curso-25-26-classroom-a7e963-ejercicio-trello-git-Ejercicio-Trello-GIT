@@ -15,7 +15,19 @@ public class PanelDePruebas {
     }
 
     public static void probarContador() {
-        // TODO: probar incrementar, decrementar, reset
+       Cronometro c = new Cronometro();
+       c.iniciar();
+        System.out.println(c.mostrarTiempo()); // devolvera 0
+       for (int i=0;i<5;i++)
+           c.tic();
+       System.out.println(c.mostrarTiempo()); //devolverá 5
+       c.pausar();
+       c.tic();
+       System.out.println(c.mostrarTiempo());  //devolerá 5 porque esta pausadp
+       c.reiniciar();
+       c.iniciar();
+       c.tic();
+       System.out.println(c.mostrarTiempo()); //devolverá 1
     }
 
     public static void probarMensaje() {
